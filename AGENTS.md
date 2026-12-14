@@ -23,7 +23,7 @@ Read `HLS_ABR_DESIGN.md` for the HLS pipeline contract.
 
 Run from the relevant subdirectory.
 
-**admin-app/** (Node 22, npm):
+**admin-app/** (Node 26, npm):
 ```bash
 npm install            # first time only
 npm run dev            # next dev on :3000
